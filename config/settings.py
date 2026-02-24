@@ -29,6 +29,7 @@ INSTALLED_APPS = [
 
     "habits",
     "users",
+    "corsheaders",
 
 
 
